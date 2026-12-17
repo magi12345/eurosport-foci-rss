@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>eurosport-labdarugas-rss</generator>
     <language>hu-HU</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:51:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:41:26 +0000</lastBuildDate>
     <item>
       <title>Közel egymilliárd eurójukba fájtak az európai kluboknak a sérülések – de melyik csapat a rekorder?</title>
       <link>https://www.eurosport.hu/labdarugas/premier-league/2026-2027/serulesek-koltsegek-statisztika-arsenal-real-madrid_sto23365355/story.shtml</link>
@@ -174,18 +174,6 @@
       <pubDate>Mon, 14 Dec 2026 17:32:43 +0000</pubDate>
       <media:group>
         <media:content url="https://i.eurosport.com/2026/12/14/image-c146dcf9-1cdc-4a52-b9ab-830a6b0db14b-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>„Nem voltunk elég jók” – Hiába a sok sérült, a Bayern München játékosai nem keresnek kifogásokat</title>
-      <link>https://www.eurosport.hu/labdarugas/bundesliga/2026-2027/vincent-kompany-bayern-munchen-seruleshullam_sto23364381/story.shtml</link>
-      <description>&lt;img src="https://i.eurosport.com/2026/12/13/image-a4e1510b-fce3-43f4-b7c8-1712a741a36e-85-2560-1440.jpeg" /&gt;
-&lt;p&gt;A címvédő Bayern München 3-1-re kikapott a Hoffenheimtől a Bundesliga 13. fordulójában. Sem az edző, sem a játékosok nem kerestek kifogást: mindannyian egyetértettek abban, hogy a sérültek ellenére jobban kell teljesíteniük.&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/bundesliga/2026-2027/vincent-kompany-bayern-munchen-seruleshullam_sto23364381/story.shtml</guid>
-      <enclosure url="https://i.eurosport.com/2026/12/13/image-a4e1510b-fce3-43f4-b7c8-1712a741a36e-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Sun, 13 Dec 2026 20:37:19 +0000</pubDate>
-      <media:group>
-        <media:content url="https://i.eurosport.com/2026/12/13/image-a4e1510b-fce3-43f4-b7c8-1712a741a36e-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
       </media:group>
     </item>
   </channel>

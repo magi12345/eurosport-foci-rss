@@ -7,7 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>eurosport-labdarugas-rss</generator>
     <language>hu-HU</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:43:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:26:48 +0000</lastBuildDate>
+    <item>
+      <title>Távozna a Real Madrid támadója, de Mourinho bezárta az ajtót és lenyelte a kulcsot</title>
+      <link>https://www.eurosport.hu/labdarugas/jose-mourinho-endrick-de-sousa-real-madrid_sto23366182/story.shtml</link>
+      <description>&lt;img src="https://i.eurosport.com/2026/12/19/image-aa5d003a-b2a7-4079-9480-e9b3b571e851-85-2560-1440.jpeg" /&gt;
+&lt;p&gt;José Mourinho vezetőedző szerint a brazil csatár, Endrick de Sousa a téli szünetben biztosan nem távozik a Real Madrid labdarúgócsapatától.&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/jose-mourinho-endrick-de-sousa-real-madrid_sto23366182/story.shtml</guid>
+      <enclosure url="https://i.eurosport.com/2026/12/19/image-aa5d003a-b2a7-4079-9480-e9b3b571e851-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Sat, 19 Dec 2026 13:13:32 +0000</pubDate>
+      <media:group>
+        <media:content url="https://i.eurosport.com/2026/12/19/image-aa5d003a-b2a7-4079-9480-e9b3b571e851-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
+      </media:group>
+    </item>
     <item>
       <title>„Így is vonzóbb a United, mint a klubok 90 százaléka” – Pochettino bele akar szólni az igazolásokba</title>
       <link>https://www.eurosport.hu/labdarugas/premier-league/2026-2027/manuel-pochettino-igazolasok-manchester-united_sto23366040/story.shtml</link>
@@ -126,18 +138,6 @@
       <pubDate>Thu, 17 Dec 2026 14:58:32 +0000</pubDate>
       <media:group>
         <media:content url="https://i.eurosport.com/2026/11/28/image-2cd97a2c-4453-41ff-a306-8217b5afcacf-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Új statisztika a Premier League-ben, ami a gólok helyett az okos játékot jutalmazza</title>
-      <link>https://www.eurosport.hu/labdarugas/premier-league/2026-2027/uj-meroszam-a-premier-leagueben_sto23365471/story.shtml</link>
-      <description>&lt;img src="https://i.eurosport.com/2026/11/24/image-78c87a82-e4ab-4696-b1ab-a3b2d15f1a3e-85-2560-1440.jpeg" /&gt;
-&lt;p&gt;Új statisztika látott napvilágot, a Decision of the Week, ami azt méri, hogy a játékosok adott helyzetben azt a döntést hozták-e meg, ami a legnagyobb százalékban emelte a gólszerzési esélyt.&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/premier-league/2026-2027/uj-meroszam-a-premier-leagueben_sto23365471/story.shtml</guid>
-      <enclosure url="https://i.eurosport.com/2026/11/24/image-78c87a82-e4ab-4696-b1ab-a3b2d15f1a3e-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 17 Dec 2026 11:44:33 +0000</pubDate>
-      <media:group>
-        <media:content url="https://i.eurosport.com/2026/11/24/image-78c87a82-e4ab-4696-b1ab-a3b2d15f1a3e-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
       </media:group>
     </item>
     <item>

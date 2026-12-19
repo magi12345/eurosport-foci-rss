@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>eurosport-labdarugas-rss</generator>
     <language>hu-HU</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:32:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:28:00 +0000</lastBuildDate>
     <item>
       <title>„Így is vonzóbb a United, mint a klubok 90 százaléka” – Pochettino bele akar szólni az igazolásokba</title>
       <link>https://www.eurosport.hu/labdarugas/premier-league/2026-2027/manuel-pochettino-igazolasok-manchester-united_sto23366040/story.shtml</link>
@@ -162,18 +162,6 @@
       <pubDate>Wed, 16 Dec 2026 17:08:52 +0000</pubDate>
       <media:group>
         <media:content url="https://i.eurosport.com/2026/12/16/image-d53c5c61-280a-4b35-a949-dfa452251e8a-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Gulácsiékat harmadosztályú csapat ejtette ki, botrány kísérte a Barcelona továbbjutását</title>
-      <link>https://www.eurosport.hu/labdarugas/copa-del-rey-mapfre/2026-2027/gulacsiek-harmadosztaly-barcelona-botrany_sto23365086/story.shtml</link>
-      <description>&lt;img src="https://i.eurosport.com/2026/12/15/image-5496a060-24d0-482e-8517-007e455aceca-85-2560-1440.jpeg" /&gt;
-&lt;p&gt;Gulácsi Péter csapata, a Villarreal a negyedik fordulóban búcsúzott a spanyol labdarúgó Király Kupától, miután kedd este - az 1-1-es rendes játékidőt követő - tizenegyespárbajban 4-2-re alulmaradt a harmadosztályú Antequera CF otthonában.&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/copa-del-rey-mapfre/2026-2027/gulacsiek-harmadosztaly-barcelona-botrany_sto23365086/story.shtml</guid>
-      <enclosure url="https://i.eurosport.com/2026/12/15/image-5496a060-24d0-482e-8517-007e455aceca-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 16 Dec 2026 08:57:38 +0000</pubDate>
-      <media:group>
-        <media:content url="https://i.eurosport.com/2026/12/15/image-5496a060-24d0-482e-8517-007e455aceca-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
       </media:group>
     </item>
   </channel>

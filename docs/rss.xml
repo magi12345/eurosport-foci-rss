@@ -7,7 +7,31 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>eurosport-labdarugas-rss</generator>
     <language>hu-HU</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:45:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:36:37 +0000</lastBuildDate>
+    <item>
+      <title>Mi az oka, hogy miközben a BL-ben remekel, a La Ligában szenved a Real Madrid?</title>
+      <link>https://www.eurosport.hu/labdarugas/la-liga/2026-2027/real-madrid-laliga-szenvedes-bl-siker_sto23366404/story.shtml</link>
+      <description>&lt;img src="https://i.eurosport.com/2026/12/17/image-b659632d-708a-49c4-8127-067081697acd-85-2560-1440.jpeg" /&gt;
+&lt;p&gt;Mi okozhatja azt a kontrasztot, ami miatt a Real Madrid a spanyol bajnokságban sokkal jobban szenved, mint a BL-ben, ahol Európa legjobb csapataival játszik?&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/la-liga/2026-2027/real-madrid-laliga-szenvedes-bl-siker_sto23366404/story.shtml</guid>
+      <enclosure url="https://i.eurosport.com/2026/12/17/image-b659632d-708a-49c4-8127-067081697acd-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 11:58:47 +0000</pubDate>
+      <media:group>
+        <media:content url="https://i.eurosport.com/2026/12/17/image-b659632d-708a-49c4-8127-067081697acd-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
+      </media:group>
+    </item>
+    <item>
+      <title>"Ha mások hibáznak, akkor is enyém a felelősség" - elégedetlenek a PL-edzők a bírói teljesítménnyel</title>
+      <link>https://www.eurosport.hu/labdarugas/premier-league/2026-2027/de-zerbi-arbeloa-jatekvezetoi-hibak_sto23366386/story.shtml</link>
+      <description>&lt;img src="https://i.eurosport.com/2026/05/11/image-8607b1d8-8809-4eb0-bf75-e2e2a515c9af-85-2560-1440.jpeg" /&gt;
+&lt;p&gt;Kikapott a Tottenham és a Fulham is a Premier League e heti fordulójában, de mindkét csapat edzője úgy érezte, hogy ez nagyrészt a játékvezetőknek volt köszönhető.&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/premier-league/2026-2027/de-zerbi-arbeloa-jatekvezetoi-hibak_sto23366386/story.shtml</guid>
+      <enclosure url="https://i.eurosport.com/2026/05/11/image-8607b1d8-8809-4eb0-bf75-e2e2a515c9af-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 10:06:52 +0000</pubDate>
+      <media:group>
+        <media:content url="https://i.eurosport.com/2026/05/11/image-8607b1d8-8809-4eb0-bf75-e2e2a515c9af-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
+      </media:group>
+    </item>
     <item>
       <title>Az Arsenal megtalálta a Viniciust pótló sztárigazolását a bal szélre</title>
       <link>https://www.eurosport.hu/labdarugas/arsenal-szelso-gondok-igazolas-nusa_sto23366239/story.shtml</link>
@@ -138,18 +162,6 @@
       <pubDate>Fri, 18 Dec 2026 10:17:05 +0000</pubDate>
       <media:group>
         <media:content url="https://i.eurosport.com/2026/12/17/image-7aea77b6-1193-481f-970d-44144cce9307-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Nagyszülei elrejtették a papírokat, jobb lehetőségre várva: így indult be a fiatal tehetség pályája</title>
-      <link>https://www.eurosport.hu/labdarugas/river-plate-santiago-espindola-tehetseg-nagyszulok-tortenet-chelsea-sajtohir_sto23365695/story.shtml</link>
-      <description>&lt;img src="https://i.eurosport.com/2026/12/17/image-42d45ed3-e7a6-434c-9951-90c671d3fa9c-85-2560-1440.jpeg" /&gt;
-&lt;p&gt;Az egyik legnagyobb argentin ”tehetséggyárnak” számító River Plate legújabb felfedezettje, Santiago Espíndola kegyeiért már bejelentkeztek az európai klubok. A 18 éves középpályás nem szokványos körülmények közt került nevelőegyesületéhez, ahol azóta már a felnőtteknél is bizonyított.&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/river-plate-santiago-espindola-tehetseg-nagyszulok-tortenet-chelsea-sajtohir_sto23365695/story.shtml</guid>
-      <enclosure url="https://i.eurosport.com/2026/12/17/image-42d45ed3-e7a6-434c-9951-90c671d3fa9c-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 18 Dec 2026 05:30:18 +0000</pubDate>
-      <media:group>
-        <media:content url="https://i.eurosport.com/2026/12/17/image-42d45ed3-e7a6-434c-9951-90c671d3fa9c-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
       </media:group>
     </item>
   </channel>

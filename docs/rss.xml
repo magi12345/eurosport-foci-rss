@@ -7,7 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>eurosport-labdarugas-rss</generator>
     <language>hu-HU</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:49:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:46:57 +0000</lastBuildDate>
+    <item>
+      <title>Cristiano Ronaldo karácsonyi mérlege: 36. trófea, 992. gól - VIDEÓ!</title>
+      <link>https://www.eurosport.hu/labdarugas/cristiano-ronaldo-36-trofea_sto23367424/story.shtml</link>
+      <description>&lt;img src="https://i.eurosport.com/2026/12/23/image-e0e19c86-e153-458d-94d1-de0882c758c7-85-2560-1440.jpeg" /&gt;
+&lt;p&gt;Cristiano Ronaldo megszerezte 36. futballtrófeáját profi pályafutása 992. góljával, amelyet csapata, az al-Nasszr színeiben ért el az al-Ahli ellen 3-1-re megnyert mérkőzésen a szaúdi szuperkupa szerdai döntőjében.&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/cristiano-ronaldo-36-trofea_sto23367424/story.shtml</guid>
+      <enclosure url="https://i.eurosport.com/2026/12/23/image-e0e19c86-e153-458d-94d1-de0882c758c7-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 24 Dec 2026 10:43:37 +0000</pubDate>
+      <media:group>
+        <media:content url="https://i.eurosport.com/2026/12/23/image-e0e19c86-e153-458d-94d1-de0882c758c7-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
+      </media:group>
+    </item>
     <item>
       <title>Visszaüthet Infantino Trump iránti lojalitása, az amerikai kongresszus beidézheti a FIFA-elnököt</title>
       <link>https://www.eurosport.hu/labdarugas/visszauethet-infantino-trump-iranti-lojalitasa_sto23367354/story.shtml</link>
@@ -186,18 +198,6 @@
       <pubDate>Mon, 21 Dec 2026 12:02:38 +0000</pubDate>
       <media:group>
         <media:content url="https://i.eurosport.com/2026/12/21/image-f0043727-d174-4738-8c45-a3e930861bd4-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>1300 kilométerre mindentől: történelmet írt a világ legdélebbi első osztályú csapata</title>
-      <link>https://www.eurosport.hu/labdarugas/deportivo-madryn-tortenelmi-feljutas-patogoniai-klub_sto23366568/story.shtml</link>
-      <description>&lt;img src="https://i.eurosport.com/2026/12/20/image-95411290-1ba5-4cde-8c37-7b97e9b63f98-85-2560-1440.jpeg" /&gt;
-&lt;p&gt;Kevés olyan történet létezik a mai labdarúgásban, mint a Deportivo Madryné. Az argentin másodosztály rájátszásának megnyerésével a patagóniai csapat olyan távolról verekedte be magát a Liga Profesionalba, ahová eddig szinte senki nem jutott el. A világ legdélebbi élvonalbeli csapata lesz, ahol…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/deportivo-madryn-tortenelmi-feljutas-patogoniai-klub_sto23366568/story.shtml</guid>
-      <enclosure url="https://i.eurosport.com/2026/12/20/image-95411290-1ba5-4cde-8c37-7b97e9b63f98-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 21 Dec 2026 05:30:33 +0000</pubDate>
-      <media:group>
-        <media:content url="https://i.eurosport.com/2026/12/20/image-95411290-1ba5-4cde-8c37-7b97e9b63f98-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
       </media:group>
     </item>
   </channel>

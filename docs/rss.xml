@@ -7,7 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>eurosport-labdarugas-rss</generator>
     <language>hu-HU</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:51:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:16:55 +0000</lastBuildDate>
+    <item>
+      <title>Szoboszlai sokoldalúsága aranyat ér a Liverpoolnak – edzője szerint ettől még értékesebb játékos</title>
+      <link>https://www.eurosport.hu/labdarugas/premier-league/2026-2027/szoboszlai-dominik-andoni-iraola-sokoldalusag_sto23367571/story.shtml</link>
+      <description>&lt;img src="https://i.eurosport.com/2026/12/12/image-5e8be4d1-6236-47b6-bb16-46be9aaeed49-85-2560-1440.jpeg" /&gt;
+&lt;p&gt;Andoni Iraola, a Liverpool FC vezetőedzője - csapata múlt szombati mérkőzésére visszatekintve - úgy fogalmazott: nagyra értékeli Szoboszlai Dominik önzetlen sokoldalúságát.&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/premier-league/2026-2027/szoboszlai-dominik-andoni-iraola-sokoldalusag_sto23367571/story.shtml</guid>
+      <enclosure url="https://i.eurosport.com/2026/12/12/image-5e8be4d1-6236-47b6-bb16-46be9aaeed49-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 15:13:11 +0000</pubDate>
+      <media:group>
+        <media:content url="https://i.eurosport.com/2026/12/12/image-5e8be4d1-6236-47b6-bb16-46be9aaeed49-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
+      </media:group>
+    </item>
     <item>
       <title>A Guardian szerint Szoboszlai a világ 47. legjobb futballistája – minden csapattársát megelőzte</title>
       <link>https://www.eurosport.hu/labdarugas/guardian-top-100-szoboszlai-dominik_sto23367489/story.shtml</link>
@@ -174,30 +186,6 @@
       <pubDate>Tue, 22 Dec 2026 18:10:37 +0000</pubDate>
       <media:group>
         <media:content url="https://i.eurosport.com/2026/12/22/image-4bab9633-5013-47b3-ad5d-a9fd05e7530d-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Rio Ngumoha megtartásáért küzd a Liverpool, de bejelentkezett érte a Bayern München is</title>
-      <link>https://www.eurosport.hu/labdarugas/premier-league/2026-2027/rio-ngumoha-liverpool-bayern-iraola_sto23366998/story.shtml</link>
-      <description>&lt;img src="https://i.eurosport.com/2026/12/04/image-62a89036-32c9-4897-a107-3c378e8600f1-85-2560-1440.jpeg" /&gt;
-&lt;p&gt;Rio Ngumoha még csak 18 éves, de már két európai gigász küzd érte. A Liverpool a megtartásáért, a Bayern München a megszerzéséért, akár már télen kiderülhet, hogy kit választ a szélső.&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/premier-league/2026-2027/rio-ngumoha-liverpool-bayern-iraola_sto23366998/story.shtml</guid>
-      <enclosure url="https://i.eurosport.com/2026/12/04/image-62a89036-32c9-4897-a107-3c378e8600f1-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 22 Dec 2026 13:49:38 +0000</pubDate>
-      <media:group>
-        <media:content url="https://i.eurosport.com/2026/12/04/image-62a89036-32c9-4897-a107-3c378e8600f1-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>"Megdöbbent, sőt talán sért is" - az UEFA elnöke ellenzi az EU orosz gyerekeket is érintő szankcióit</title>
-      <link>https://www.eurosport.hu/labdarugas/veferin-orosz-klubbok-allaspont_sto23366960/story.shtml</link>
-      <description>&lt;img src="https://i.eurosport.com/2026/08/04/image-ca38a349-b277-4d5c-9459-f719f4897952-85-2560-1440.jpeg" /&gt;
-&lt;p&gt;Aleksander Čeferin, az Európai Labdarúgó Szövetség (UEFA) elnöke megdöbbent az európai kormányok álláspontján az orosz gyerekekkel kapcsolatban, akiket kitiltottak a nemzetközi tornákról.&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/veferin-orosz-klubbok-allaspont_sto23366960/story.shtml</guid>
-      <enclosure url="https://i.eurosport.com/2026/08/04/image-ca38a349-b277-4d5c-9459-f719f4897952-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 22 Dec 2026 11:09:21 +0000</pubDate>
-      <media:group>
-        <media:content url="https://i.eurosport.com/2026/08/04/image-ca38a349-b277-4d5c-9459-f719f4897952-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
       </media:group>
     </item>
   </channel>

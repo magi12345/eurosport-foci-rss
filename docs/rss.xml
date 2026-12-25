@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>eurosport-labdarugas-rss</generator>
     <language>hu-HU</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:15:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:02:43 +0000</lastBuildDate>
     <item>
       <title>A Guardian szerint Szoboszlai a világ 47. legjobb futballistája – minden csapattársát megelőzte</title>
       <link>https://www.eurosport.hu/labdarugas/guardian-top-100-szoboszlai-dominik_sto23367489/story.shtml</link>
@@ -198,30 +198,6 @@
       <pubDate>Tue, 22 Dec 2026 11:09:21 +0000</pubDate>
       <media:group>
         <media:content url="https://i.eurosport.com/2026/08/04/image-ca38a349-b277-4d5c-9459-f719f4897952-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>„Megszakad a szívem” – Mourinho arról, milyen nehéz Viníciust a kispadon hagynia</title>
-      <link>https://www.eurosport.hu/labdarugas/la-liga/2026-2027/megszakad-a-szivem-mourinho-vinicius-padoztatasarol_sto23366801/story.shtml</link>
-      <description>&lt;img src="https://i.eurosport.com/2026/12/21/image-ec082e51-3223-4878-8091-1ee2306d2091-85-2560-1440.jpeg" /&gt;
-&lt;p&gt;José Mourinho elárulta, miért esik nehezére Vinícius Júnior padoztatása, miután a brazil támadó a Deportivo La Coruña elleni, 3–0-ra megnyert mérkőzésen sem volt kezdő. A Real Madrid vezetőedzője emellett a madridiak nyolcpontos hátránya kapcsán egy „rejtett kezet” is emlegetett, amely szerinte…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/la-liga/2026-2027/megszakad-a-szivem-mourinho-vinicius-padoztatasarol_sto23366801/story.shtml</guid>
-      <enclosure url="https://i.eurosport.com/2026/12/21/image-ec082e51-3223-4878-8091-1ee2306d2091-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 21 Dec 2026 17:54:46 +0000</pubDate>
-      <media:group>
-        <media:content url="https://i.eurosport.com/2026/12/21/image-ec082e51-3223-4878-8091-1ee2306d2091-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>122 év alatt egyszer sem állt olyan közel a csodához a német élcsapat, mint most</title>
-      <link>https://www.eurosport.hu/labdarugas/bundesliga/2026-2027/freiburg-bl-indulas_sto23366725/story.shtml</link>
-      <description>&lt;img src="https://i.eurosport.com/2026/12/21/image-f0043727-d174-4738-8c45-a3e930861bd4-85-2560-1440.jpeg" /&gt;
-&lt;p&gt;Az őszi szezont követően a második helyen áll az SC Freiburg a Bundesligában, melynek első négy helyezettje indulhat a Bajnokok Ligája következő kiírásában, amelyben a 122 éves klub még egyszer sem indult.&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/bundesliga/2026-2027/freiburg-bl-indulas_sto23366725/story.shtml</guid>
-      <enclosure url="https://i.eurosport.com/2026/12/21/image-f0043727-d174-4738-8c45-a3e930861bd4-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 21 Dec 2026 12:02:38 +0000</pubDate>
-      <media:group>
-        <media:content url="https://i.eurosport.com/2026/12/21/image-f0043727-d174-4738-8c45-a3e930861bd4-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
       </media:group>
     </item>
   </channel>

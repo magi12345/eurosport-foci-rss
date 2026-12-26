@@ -7,7 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>eurosport-labdarugas-rss</generator>
     <language>hu-HU</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:29:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:23:01 +0000</lastBuildDate>
+    <item>
+      <title>Karácsony másnapja, amely örökre megváltoztatta a brit futball arculatát</title>
+      <link>https://www.eurosport.hu/labdarugas/premier-league/2026-2027/karacsony-masnapja-amely-orokre-megvaltoztatta-a-brit-futball-arculatat_sto23367071/story.shtml</link>
+      <description>&lt;img src="https://i.eurosport.com/2026/12/23/image-41d2a684-b975-4bd7-8711-e9225308dc79-85-2560-1440.jpeg" /&gt;
+&lt;p&gt;Karácsonykor óhatatlanul eszünkbe jut a betlehemi jászol, és bizony a futball kapcsán is van egy hely, melyet a játék bölcsőjeként emlegetünk. Angliából indult világhódító útjára a labdarúgás, a britek pedig mindig is úgy tekintettek magukra, mint a sportág birtokosaira. 27 évvel ezelőtt azonban…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/premier-league/2026-2027/karacsony-masnapja-amely-orokre-megvaltoztatta-a-brit-futball-arculatat_sto23367071/story.shtml</guid>
+      <enclosure url="https://i.eurosport.com/2026/12/23/image-41d2a684-b975-4bd7-8711-e9225308dc79-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Sat, 26 Dec 2026 09:11:35 +0000</pubDate>
+      <media:group>
+        <media:content url="https://i.eurosport.com/2026/12/23/image-41d2a684-b975-4bd7-8711-e9225308dc79-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
+      </media:group>
+    </item>
     <item>
       <title>Szoboszlai sokoldalúsága aranyat ér a Liverpoolnak – edzője szerint ettől még értékesebb játékos</title>
       <link>https://www.eurosport.hu/labdarugas/premier-league/2026-2027/szoboszlai-dominik-andoni-iraola-sokoldalusag_sto23367571/story.shtml</link>
@@ -174,18 +186,6 @@
       <pubDate>Wed, 23 Dec 2026 08:30:59 +0000</pubDate>
       <media:group>
         <media:content url="https://i.eurosport.com/2026/12/23/image-c42067a1-6a57-41f3-bbb1-641094024e1d-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Ítéletet hirdettek Maradona halálának ügyében: börtönbüntetést kaptak az orvosai</title>
-      <link>https://www.eurosport.hu/labdarugas/maradona-ugy-iteletek_sto23367074/story.shtml</link>
-      <description>&lt;img src="https://i.eurosport.com/2026/12/22/image-4bab9633-5013-47b3-ad5d-a9fd05e7530d-85-2560-1440.jpeg" /&gt;
-&lt;p&gt;A legendás futballista, Diego Maradona halálának ügyében Argentínában a bíróság háromtól tíz évig terjedő börtönbüntetésre ítélt kedden hat egészségügyi szakembert, akiket súlyos gondatlanságból elkövetett emberöléssel vádoltak meg az ügyészek.&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.eurosport.hu/labdarugas/maradona-ugy-iteletek_sto23367074/story.shtml</guid>
-      <enclosure url="https://i.eurosport.com/2026/12/22/image-4bab9633-5013-47b3-ad5d-a9fd05e7530d-85-2560-1440.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 22 Dec 2026 18:10:37 +0000</pubDate>
-      <media:group>
-        <media:content url="https://i.eurosport.com/2026/12/22/image-4bab9633-5013-47b3-ad5d-a9fd05e7530d-85-2560-1440.jpeg" type="image/jpeg" medium="image"/>
       </media:group>
     </item>
   </channel>
